@@ -5,7 +5,7 @@ import urllib.error as _meter_urlerr
 Generate README.md files from project analysis. — MEOK AI Labs."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, os, re, hashlib
 from datetime import datetime, timezone
